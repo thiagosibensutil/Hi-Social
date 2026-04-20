@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HI SOCIAL | Digital Intelligence</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo-container">
+            <div class="logo">HI <span>SOCIAL</span></div>
+            <p class="tagline">MARKETING & STRATEGY</p>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Início</a></li>
+            <li><a href="#servicos">Expertise</a></li>
+            <li><a href="#contato" class="btn-nav">Contato</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <span class="top-tag">ESTRATÉGIA DIGITAL</span>
+        <h1>O que falta na sua marca começa <span>aqui.</span></h1>
+        <p>Conectamos essência e tecnologia para criar presenças digitais inesquecíveis.</p>
+
+        <div class="hero-btns">
+            <a href="#servicos" class="btn-main">Explorar expertise</a>
+        </div>
+    </div>
+</section>
+
+<section id="manifesto" class="manifesto reveal">
+    <div class="container manifesto-flex">
+        <div class="manifesto-img">
+            <img src="Imagens/eu.png" alt="Thiago Sutil">
+            <span class="ceo">CEO Thiago Sutil</span>
+        </div>
+
+        <div class="manifesto-text">
+            <span class="top-tag">NOSSA ESSÊNCIA</span>
+            <h2>
+                Eu sou o fundador da HI SOCIAL, uma empresa que nasce com uma visão clara:
+                <span>transformar algoritmos em conexões humanas reais.</span>
+            </h2>
+            <p>
+                Entramos no mercado com uma proposta nova, unindo estratégia, design e inteligência digital para criar experiências que não apenas chamam atenção, mas geram resultados concretos e mensuráveis.
+            </p>
+            <p>
+                Aqui, cada projeto é pensado com foco em performance, crescimento e posicionamento sólido — porque acreditamos que presença digital sem resultado não faz sentido.
+            </p>
+            <p>
+                Mais do que construir marcas, construímos relações. A HI SOCIAL carrega valores que vão além do digital: acreditamos na união, no compromisso verdadeiro e em parcerias que crescem junto com cada cliente.
+            </p>
+            <p>
+                Não entregamos apenas serviços — entregamos valor, consistência e resultados para quem quer se destacar de forma inteligente e sofisticada.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="reviews reveal">
+    <div class="container reviews-modern">
+
+        <div class="reviews-img-box">
+            <img src="Imagens/ava.png" alt="Avaliações de clientes da HI SOCIAL">
+        </div>
+
+        <div class="reviews-content">
+            <span class="top-tag">PROVA SOCIAL</span>
+            <h2>Resultados que geram <span>confiança real.</span></h2>
+            <p>
+                A HI SOCIAL transforma presença digital em posicionamento, autoridade e conexão com o público certo. Cada estratégia é construída com intenção para que sua marca seja percebida, lembrada e escolhida.
+            </p>
+
+            <div class="reviews-buttons">
+                <a href="https://wa.me/41991530405" class="btn-main" target="_blank">Fale com a HI SOCIAL</a>
+                <a href="https://instagram.com/" class="btn-outline" target="_blank">Instagram</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="servicos" class="expertise reveal">
+    <div class="container">
+        <div class="section-heading">
+            <span class="top-tag">EXPERTISE</span>
+            <h2>Soluções pensadas para marcas que querem <span>crescer com inteligência.</span></h2>
+        </div>
+
+        <div class="expertise-grid">
+            <div class="expertise-card">
+                <span class="card-number">01</span>
+                <h3>Social Media Strategy</h3>
+                <p>Gestão de conteúdo com curadoria visual, linguagem estratégica e presença digital consistente.</p>
+            </div>
+
+            <div class="expertise-card">
+                <span class="card-number">02</span>
+                <h3>Brand Identity</h3>
+                <p>Identidades visuais minimalistas e sofisticadas para transmitir valor, autoridade e diferenciação.</p>
+            </div>
+
+            <div class="expertise-card">
+                <span class="card-number">03</span>
+                <h3>Performance & Ads</h3>
+                <p>Campanhas inteligentes com foco em alcance qualificado, conversão e crescimento sustentável.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contato" class="contact reveal">
+    <div class="contact-box">
+        <span class="top-tag">VAMOS CONVERSAR</span>
+        <h2>Pronto para elevar sua <span>presença?</span></h2>
+        <p>Vamos construir uma marca mais forte, estratégica e memorável para o seu negócio.</p>
+
+        <div class="contact-buttons">
+            <a href="https://wa.me/41991530405" class="btn-main" target="_blank">Falar no WhatsApp</a>
+            <a href="https://instagram.com/" class="btn-outline" target="_blank">Instagram</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-content">
+        <div class="logo">HI <span>SOCIAL</span></div>
+        <p>&copy; 2026 HI SOCIAL. Todos os direitos reservados.</p>
+    </div>
+</footer>
+
+<script>
+const reveals = document.querySelectorAll('.reveal');
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('active');
+    }
+  });
+}, {
+  threshold: 0.15
+});
+
+reveals.forEach((el) => observer.observe(el));
+
+window.addEventListener('scroll', () => {
+  const header = document.querySelector('header');
+  if (window.scrollY > 40) {
+    header.classList.add('scrolled');
+  } else {
+    header.classList.remove('scrolled');
+  }
+});
+</script>
+
+</body>
+</html>
